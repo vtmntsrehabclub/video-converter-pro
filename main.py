@@ -5,7 +5,7 @@ from tkinter import filedialog, messagebox
 import threading
 
 def convert_video(input_file, output_format):
-    """Функция конвертации, работающая в отдельном потоке."""
+    """!Функция конвертации, работающая в отдельном потоке."""
     try:
         # Формируем путь для выходного файла в той же папке, что и оригинал
         base_path = os.path.splitext(input_file)[0]
